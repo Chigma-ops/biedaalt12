@@ -29,7 +29,10 @@ const Home = () => {
 
             <ul className="hidden gap-6 text-sm md:flex md:items-center">
               <li>
-                <a className="text-neutral-500 underline-offset-4 hover:text-black hover:underline dark:text-neutral-400 dark:hover:text-neutral-300" href="search">
+                <a
+                  className="text-neutral-500 underline-offset-4 hover:text-black hover:underline dark:text-neutral-400 dark:hover:text-neutral-300"
+                  href="search"
+                >
                   All
                 </a>
               </li>
@@ -78,15 +81,21 @@ const Home = () => {
         </div>
       </div>
       <div className="w-full  p-20">
-  <div className="flex flex-col justify-center p-20 gap-10">
-    <p className="text-3xl font-bold text-left">Terms & Conditions</p>
-    <p className="text-xl font-bold text-left">
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nam libero justo laoreet sit amet cursus sit. Dictumst quisque sagittis purus sit amet volutpat consequat. Egestas diam in arcu cursus euismod. Sed faucibus turpis in eu mi bibendum. Consectetur libero id faucibus nisl. Quisque id diam vel quam elementum. Eros donec ac odio tempor orci dapibus ultrices. Turpis tincidunt id aliquet risus. Pellentesque eu tincidunt tortor aliquam nulla facilisi cras fermentum odio.
-
-    </p>
-  </div>
-</div>
-
+        <div className="flex flex-col justify-center p-20 gap-10">
+          <p className="text-3xl font-bold text-left">Terms & Conditions</p>
+          <p className="text-xl font-bold text-left">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Nam
+            libero justo laoreet sit amet cursus sit. Dictumst quisque sagittis
+            purus sit amet volutpat consequat. Egestas diam in arcu cursus
+            euismod. Sed faucibus turpis in eu mi bibendum. Consectetur libero
+            id faucibus nisl. Quisque id diam vel quam elementum. Eros donec ac
+            odio tempor orci dapibus ultrices. Turpis tincidunt id aliquet
+            risus. Pellentesque eu tincidunt tortor aliquam nulla facilisi cras
+            fermentum odio.
+          </p>
+        </div>
+      </div>
 
       <div className="border h-full w-full bg-white"></div>
       <footer className="text-sm text-neutral-500 dark:text-neutral-400 p-10 flex flex-row justify-between items-start">
@@ -113,23 +122,41 @@ const Home = () => {
             </a>
           </div>
           <div className="flex flex-col gap-2">
-            <a className="block text-lg underline-offset-4 text-white hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300" href="/">
+            <a
+              className="block text-lg underline-offset-4 text-white hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300"
+              href="/"
+            >
               Home
             </a>
-            <a className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300" href="/about">
+            <a
+              className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300"
+              href="/about"
+            >
               About
             </a>
-            <a className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300" href="Terms">
-            Terms & Conditions
+            <a
+              className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300"
+              href="Terms"
+            >
+              Terms & Conditions
             </a>
-            <a className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300" href="shipping">
-            Shipping & Return Policy
+            <a
+              className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300"
+              href="shipping"
+            >
+              Shipping & Return Policy
             </a>
-            <a className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300" href="Privacy">
+            <a
+              className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300"
+              href="Privacy"
+            >
               Privacy
             </a>
-            <a className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300" href="FAQ">
-            FAQ
+            <a
+              className="block text-lg underline-offset-4 hover:text-black hover:underline md:inline-block md:text-sm dark:hover:text-neutral-300"
+              href="FAQ"
+            >
+              FAQ
             </a>
           </div>
         </div>

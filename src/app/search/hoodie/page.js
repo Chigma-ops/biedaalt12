@@ -5,7 +5,7 @@ export default function Products() {
   const productsData = [
     {
         id: 3,
-        title: "✨ Shop Now",
+        title: "Shop Now",
         link: "/product/t-shirt",
         image:
           "https://demo.vercel.store/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0754%2F3727%2F7491%2Ffiles%2Fhoodie-1.png%3Fv%3D1690003482&w=1080&q=75",

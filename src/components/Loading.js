@@ -5,28 +5,28 @@ export default function Loading() {
   const loadingData = [
     {
       id: 1,
-      title: "🔥 Hello — New Arrivals Just Landed!",
+      title: "Hello — New Arrivals Just Landed!",
       link: "/product/t-shirt",
       image:
         "https://demo.vercel.store/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0754%2F3727%2F7491%2Ffiles/hoodie-1.png%3Fv%3D1690003482&w=1080&q=75",
     },
     {
       id: 2,
-      title: "👕 Trendy T-Shirts | 👜 Stylish Bags | ☕ Cool Cups",
+      title: "Trendy T-Shirts | 👜 Stylish Bags | ☕ Cool Cups",
       link: "/product/t-shirt",
       image:
         "https://demo.vercel.store/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0754%2F3727%2F7491%2Ffiles/baby-onesie-beige-1.png%3Fv%3D1690002632&w=1080&q=75",
     },
     {
       id: 3,
-      title: "✨ Shop Now at Acme Store ✨",
+      title: "Shop Now at Acme Store ✨",
       link: "/product/t-shirt",
       image:
         "https://demo.vercel.store/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0754%2F3727%2F7491%2Ffiles/baby-cap-black.png%3Fv%3D1690002570&w=1080&q=75",
     },
     {
       id: 4,
-      title: "🚀 Free Shipping on All Orders Above $50!",
+      title: "Free Shipping on All Orders Above $50!",
       link: "/product/t-shirt",
       image:
         "https://demo.vercel.store/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0754%2F3727%2F7491%2Ffiles/mug-1.png%3Fv%3D1690003527&w=1080&q=75",
